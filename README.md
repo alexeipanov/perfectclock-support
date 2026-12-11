@@ -1,6 +1,6 @@
 # Perfect Clock
 
-**Perfect Clock** is a world clock timeline for tracking time zones, working hours, events, and overlapping free time across different locations.
+**Perfect Clock** is a time zone calendar app: it puts your calendar events on a timeline for each of your cities, so every meeting lines up with the local time everywhere at once — with working hours, holidays and clock changes.
 
 Website: <https://perfectclock.cc>
 
@@ -10,9 +10,20 @@ Firefox extension: [Perfect Clock on Mozilla](https://addons.mozilla.org/firefox
 
 Edge extension: [Perfect Clock on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/perfect-clock/jhcfenjjldppmbopjldopaeopoomeepk?utm_source=perfectclock-support.cc&utm_medium=support&utm_campaign=readme)
 
-## Public calendars
+## Features
 
-Ready-made event calendars shown on the timeline in your time zone. Free, no sign-up. Browse them all by category: [public calendars by topic](https://perfectclock.cc/categories).
+* **Your calendar in every city** — connect your calendar read-only: Google Calendar, Outlook or a calendar link such as Apple iCloud. Your events appear on the timeline of each city you add.
+* **Browser extensions** — keep your time zones next to your mail and video calls, in the Chrome or Edge side panel or the Firefox sidebar.
+* **[ChatGPT app](https://perfectclock.cc/ai)** — describe a meeting in a chat and get everyone's local time, with working hours, holidays and DST checked, then open the schedule in Perfect Clock. Works with any assistant that supports remote MCP servers: `https://perfectclock.cc/mcp`.
+* **[Discord bot](https://perfectclock.cc/discord)** — mention the bot with a meeting or event and get the time in every city; each member sees their own time.
+* **[Curated calendars](https://perfectclock.cc/categories)** — market hours, sports, launches, radio schedules and more, on the timelines of your cities (see below).
+* **[Perfect Clock Pro](https://perfectclock.cc/pro)** — coming soon: keep every calendar, share them, get clock-change alerts and unlimited cities. Join the waitlist on the site.
+
+Free, with no ads and no sign-up to start.
+
+## Curated calendars
+
+Ready-made event calendars shown on the timeline in your time zone. Free, no sign-up. Browse them all by category: [curated calendars by topic](https://perfectclock.cc/categories).
 
 **[Market hours in your time zone](https://perfectclock.cc/markets)**
 
@@ -42,15 +53,27 @@ Ready-made event calendars shown on the timeline in your time zone. Free, no sig
 * [Winter World Cup](https://perfectclock.cc/winter-world-cup) — skiing, biathlon, ski jumping, sliding and skating start times
 * [Endurance](https://perfectclock.cc/endurance) — World Marathon Majors, IRONMAN World Championship and cycling classics
 
-**Space & astronomy**
+**[Space](https://perfectclock.cc/space)**
 
 * [Rocket Launches](https://perfectclock.cc/rocket-launches) — upcoming SpaceX, Rocket Lab, ISRO and JAXA launches, with Polymarket odds
-* Launches by site and provider: [Cape Canaveral & Kennedy Space Center](https://perfectclock.cc/cape-canaveral-launches), [Vandenberg](https://perfectclock.cc/vandenberg-launches), [SpaceX](https://perfectclock.cc/spacex-launches), [Rocket Lab](https://perfectclock.cc/rocket-lab-launches)
+* Launches by site and provider: [Cape Canaveral & Kennedy Space Center](https://perfectclock.cc/cape-canaveral-launches), [Vandenberg](https://perfectclock.cc/vandenberg-launches), [Rocket Lab](https://perfectclock.cc/rocket-lab-launches)
+
+**[Astronomy](https://perfectclock.cc/astronomy)**
+
 * [Moon Phases](https://perfectclock.cc/moon-phases) — new, first quarter, full and last quarter to the minute, with full moon names and supermoons
 * [Meteor Showers](https://perfectclock.cc/meteor-showers) — peaks of the Geminids, Perseids, Quadrantids and ten more annual showers, with moonlight
 * [Comets](https://perfectclock.cc/comets) — comets within reach of binoculars or a small telescope this year
 * [Near-Earth Asteroids](https://perfectclock.cc/near-earth-asteroids) — asteroids passing closer than the Moon and large flybys, from NASA/JPL data
-* [Remote Observatory Dark Hours](https://perfectclock.cc/remote-observatory-dark-hours) — astronomical night and moon-free hours at Siding Spring, Río Hurtado, Hakos, Nerpio, New Mexico and Utah ([astronomy schedules](https://perfectclock.cc/astronomy))
+* [Remote Observatory Dark Hours](https://perfectclock.cc/remote-observatory-dark-hours) — astronomical night and moon-free hours at Siding Spring, Río Hurtado, Hakos, Nerpio, New Mexico and Utah
+
+**[Weather & Sea](https://perfectclock.cc/weather)**
+
+* [Marine Forecast Times](https://perfectclock.cc/marine-forecast-times) — when NHC hurricane advisories, US high seas forecasts, the Shipping Forecast and JMA typhoon advisories come out
+* [Weather Model Runs](https://perfectclock.cc/weather-model-runs) — when each GFS and ECMWF run arrives: the 00, 06, 12 and 18 UTC cycles
+
+**[Conferences](https://perfectclock.cc/conferences)**
+
+* [Computer Science Conferences](https://perfectclock.cc/computer-conferences) — AI, machine learning, security, systems and theory conferences on their dates, with submission deadlines
 
 **[Time](https://perfectclock.cc/time)**
 
@@ -63,6 +86,7 @@ Ready-made event calendars shown on the timeline in your time zone. Free, no sig
 * HF weather fax, with the charts of each transmission for NOAA, DWD, Kagoshima and the Australian stations: [North Atlantic & Europe](https://perfectclock.cc/weather-fax-atlantic), [Pacific](https://perfectclock.cc/weather-fax-pacific), [Australia & Indian Ocean](https://perfectclock.cc/weather-fax-indian-ocean)
 * [Shipping Forecast](https://perfectclock.cc/shipping-forecast) — BBC Radio 4 broadcast times, with the inshore waters forecast
 * Coast radio weather and safety broadcasts: [UK & Ireland](https://perfectclock.cc/maritime-weather-uk-ireland), [Atlantic Europe](https://perfectclock.cc/maritime-weather-atlantic-europe), [Mediterranean](https://perfectclock.cc/maritime-weather-mediterranean), [Scandinavia & Iceland](https://perfectclock.cc/maritime-weather-scandinavia), [US & Caribbean](https://perfectclock.cc/maritime-weather-usa), [Canada](https://perfectclock.cc/maritime-weather-canada), [Pacific](https://perfectclock.cc/maritime-weather-pacific)
+* [NAVTEX](https://perfectclock.cc/navtex) — every station on 518 kHz with its ID letter and broadcast slots: [North Sea, Baltic & Atlantic Europe](https://perfectclock.cc/navtex-northern-europe), [Mediterranean, Black Sea & Caspian](https://perfectclock.cc/navtex-mediterranean), [Americas](https://perfectclock.cc/navtex-americas), [Asia & Western Pacific](https://perfectclock.cc/navtex-asia-pacific), [Africa, Indian Ocean & Gulf](https://perfectclock.cc/navtex-africa-indian-ocean), [Arctic](https://perfectclock.cc/navtex-arctic)
 * [Mystery Stations](https://perfectclock.cc/mystery-stations) — numbers stations, UVB-76 "The Buzzer", The Pip and The Squeaky Wheel
 
 **[Ham radio contest calendars](https://perfectclock.cc/ham-radio)**
