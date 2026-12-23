@@ -28,34 +28,31 @@ Ready-made event calendars shown on the timeline in your time zone. Free, no sig
 **[Market hours in your time zone](https://perfectclock.cc/markets)**
 
 * [Big Four Stock Exchanges](https://perfectclock.cc/big-four-stock-exchanges) — NYSE, NASDAQ, Shanghai and Tokyo trading hours with holidays and early closes
-* [Forex Sessions & News](https://perfectclock.cc/forex) — Sydney, Tokyo, London and New York sessions and high-impact news, with Polymarket odds on Fed, ECB and BoE decisions
-* [Crypto Expiries & Macro](https://perfectclock.cc/crypto) — Deribit and CME BTC/ETH expiries, US macro news and Polymarket odds on BTC and ETH prices
+* [Forex Sessions & News](https://perfectclock.cc/forex) — Sydney, Tokyo, London and New York sessions and high-impact news, with Fed, ECB and BoE rate decisions
+* [Crypto Expiries & Macro](https://perfectclock.cc/crypto) — Deribit and CME BTC/ETH expiries, US macro news and Bitcoin ETF flows
 * [US Economic Calendar](https://perfectclock.cc/us-economic-calendar) — FOMC rate decisions and press conferences, CPI inflation and the jobs report
 * [Central Bank Decisions](https://perfectclock.cc/central-bank-decisions) — rate decisions of the Fed, ECB, Bank of England, Bank of Japan, Bank of Canada, RBA and SNB
 * [Earnings Calendar](https://perfectclock.cc/earnings-calendar) — quarterly reports of the 20 largest US companies, before the open or after the close, plus options expirations
 
-**[Sports schedules](https://perfectclock.cc/sports) with [Polymarket odds on a timeline](https://perfectclock.cc/polymarket)**
+**[Sports schedules in your time zone](https://perfectclock.cc/sports)**
 
-* [F1 & Polymarket](https://perfectclock.cc/f1-polymarket) — every practice, sprint, qualifying and race
-* [NFL & Polymarket](https://perfectclock.cc/nfl-polymarket) — every NFL game of the season and the playoffs, with US TV and radio
-* [Premier League & Polymarket](https://perfectclock.cc/premier-league-polymarket) — every Premier League fixture at its kick-off, with the US TV channel
-* [European Football & Polymarket](https://perfectclock.cc/european-football-polymarket) — Champions League, LaLiga, Serie A, Bundesliga and Ligue 1 fixtures
-* [College Sports & Polymarket](https://perfectclock.cc/college-sports-polymarket) — Top 25 college football and basketball, the bowls, the College Football Playoff and March Madness
-* [World Sports & Polymarket](https://perfectclock.cc/sports-polymarket) — Champions League, UFC, tennis finals and big boxing fights
-* [MLB & Polymarket](https://perfectclock.cc/mlb-polymarket) — the World Series and every MLB game of the season, with US TV and radio
-* [NBA & Polymarket](https://perfectclock.cc/nba-polymarket) — every NBA game of the season
-* [NHL & Polymarket](https://perfectclock.cc/nhl-polymarket) — every NHL game of the season
-* [NASCAR & Polymarket](https://perfectclock.cc/nascar-polymarket) — Cup, O'Reilly and Truck Series races
-
-**[More sports start times](https://perfectclock.cc/sports)**
-
+* [Formula 1](https://perfectclock.cc/f1) — every practice, sprint, qualifying and race
+* [NFL](https://perfectclock.cc/nfl) — every NFL game of the season and the playoffs, with US TV and radio
+* [Premier League](https://perfectclock.cc/premier-league) — every Premier League fixture at its kick-off, with the US TV channel
+* [European Football](https://perfectclock.cc/european-football) — Champions League, LaLiga, Serie A, Bundesliga, Ligue 1 and Nations League fixtures
+* [College Sports](https://perfectclock.cc/college-sports) — Top 25 college football and basketball, the bowls, the College Football Playoff and March Madness
+* [UFC](https://perfectclock.cc/ufc) — early prelims, prelims and main card of every event, with the fight list
+* [MLB](https://perfectclock.cc/mlb) — the World Series and every MLB game of the season, with US TV and radio
+* [NBA](https://perfectclock.cc/nba) — every NBA game of the season
+* [NHL](https://perfectclock.cc/nhl) — every NHL game of the season
+* [NASCAR](https://perfectclock.cc/nascar) — Cup, O'Reilly and Truck Series races
 * [MotoGP](https://perfectclock.cc/motogp) — MotoGP sessions plus Moto2 and Moto3 races
 * [Winter World Cup](https://perfectclock.cc/winter-world-cup) — skiing, biathlon, ski jumping, sliding and skating start times
 * [Endurance](https://perfectclock.cc/endurance) — World Marathon Majors, IRONMAN World Championship and cycling classics
 
 **[Space](https://perfectclock.cc/space)**
 
-* [Rocket Launches](https://perfectclock.cc/rocket-launches) — upcoming SpaceX, Rocket Lab, ISRO and JAXA launches, with Polymarket odds
+* [Rocket Launches](https://perfectclock.cc/rocket-launches) — upcoming SpaceX, Rocket Lab, ISRO and JAXA launches
 * Launches by site and provider: [Cape Canaveral & Kennedy Space Center](https://perfectclock.cc/cape-canaveral-launches), [Vandenberg](https://perfectclock.cc/vandenberg-launches), [Rocket Lab](https://perfectclock.cc/rocket-lab-launches)
 
 **[Astronomy](https://perfectclock.cc/astronomy)**
